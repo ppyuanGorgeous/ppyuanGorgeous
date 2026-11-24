@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Peiyuan Liu
 
-<!--
-**ppyuanGorgeous/ppyuanGorgeous** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an **M.S. in Computer Science student at the University of Chicago**, based in Chicago and expecting to graduate in December 2027.
 
-Here are some ideas to get you started:
+**I'm seeking a Summer 2027 Software Engineering Internship**, with an interest in full-stack development, backend systems, and AI applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured project
+
+### [QuickBite](https://github.com/ppyuanGorgeous/QuickBite)
+
+A food-ordering web application built with **React, TypeScript, Spring Boot, and PostgreSQL**.
+
+- React frontend with restaurant browsing, menu views, and authentication flows.
+- Java backend with REST APIs for users, restaurants, menus, and shopping carts.
+- Spring Security, Spring Data JDBC, Caffeine caching, and cart service unit tests.
+
+[Explore the code and setup guide →](https://github.com/ppyuanGorgeous/QuickBite#readme)
+
+## Technologies I work with
+
+| Area | Technologies |
+| --- | --- |
+| Languages | Java, TypeScript, JavaScript, Go, Kotlin |
+| Web & backend | React, Next.js, Spring Boot, Tailwind CSS, TanStack Query, REST APIs |
+| Data & cloud | PostgreSQL, Elasticsearch, Pinecone, AWS, Google Cloud |
+| Other experience | Android / Jetpack Compose, RAG applications, AI agents, MCP |
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/peiyuan-liu-2b3252427/) · [GitHub](https://github.com/ppyuanGorgeous)
